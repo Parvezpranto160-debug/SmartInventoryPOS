@@ -1,0 +1,9 @@
+﻿*.zip
+ALL BACKUP/
+Backup_Menu/
+Backup_Menu2/
+Backup_Start/
+SmartInventoryPOS_BACKUP/
+bin/
+obj/
+.vs/
